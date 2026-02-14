@@ -1,0 +1,30 @@
+The student's ID is 500
+The student's name is Daisy
+The student's grade level is Senior
+The student's major is Musical Theatre
+The student's GPA is 4
+The student's advisor's ID is 123
+The student's ID is 1
+The student's name is Peter
+The student's grade level is Sophomore
+The student's major is Data Science
+The student's GPA is 3.5
+The student's advisor's ID is 123
+The student's ID is 200
+The student's name is Saniya
+The student's grade level is Junior
+The student's major is Graphic Design
+The student's GPA is 4.5
+The student's advisor's ID is 456
+The student's ID is 500
+The student's name is Daisy
+The student's grade level is Senior
+The student's major is Musical Theatre
+The student's GPA is 4
+The student's advisor's ID is 123
+The faculty member's ID is 123
+The faculty member's name is Bob
+The faculty member's level is Lecturer
+The faculty member's department is Math
+The faculty members' advisees' IDs are Advisee #1's ID: 1
+Advisee #2's ID: 500
